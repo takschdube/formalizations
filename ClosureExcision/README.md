@@ -1,6 +1,6 @@
 # Excision fails for inductive-product cubical homology of closure spaces
 
-Taksch Dube and Alexander Tregub. MSC 2020: 55N35 (primary); 54A05, 05C10, 68V20.
+Taksch Dube. MSC 2020: 55N35 (primary); 54A05, 05C10, 68V20.
 
 Release `closure-space-excision-v1`. Statement numbers are the paper's; each kind of statement is numbered separately.
 
