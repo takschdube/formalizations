@@ -21,7 +21,7 @@ continuous for the product topology (`IsProdSq`). Every product square is a box 
 
 * `ClosureSpace.isPath_iff_continuous`, `ClosureSpace.isBoxSq_iff_continuous`,
   `ClosureSpace.isProdSq_iff_continuous`: the definitions are continuity on `𝕀`, on `𝕀 ⊡ 𝕀` and
-  on `𝕀 × 𝕀` ([DT], (1)).
+  on `𝕀 × 𝕀` ([D], (1)).
 * `ClosureSpace.isProdSq_isBoxSq`: product squares are box squares.
 * `ClosureSpace.IsPath.pext_comp`: a path composed with a continuous real function is continuous.
 * `ClosureSpace.isPath_ofTop`, `ClosureSpace.IsPath.continuous_ofTop`: in a topological space the
@@ -29,7 +29,7 @@ continuous for the product topology (`IsProdSq`). Every product square is a box 
 
 ## References
 
-* [DT] T. Dube and A. Tregub, *Excision fails for inductive-product cubical homology of closure
+* [D] T. Dube, *Excision fails for inductive-product cubical homology of closure
   spaces*.
 -/
 

@@ -12,12 +12,12 @@ interiors holds for the directed interval as well.
 
 * `ClosureSpace.cubesInP_eq`: on a symmetric closure space the `(J₊, ⊡)` and `(J₁, ⊡)` chain
   groups coincide.
-* `ClosureSpace.plus_excision_of_iterate_int_cover`, `ClosureSpace.plus_cube_small`: [DT],
+* `ClosureSpace.plus_excision_of_iterate_int_cover`, `ClosureSpace.plus_cube_small`: [D],
   Theorem 1 and Proposition 1 for the directed interval, on symmetric closure spaces.
 
 ## References
 
-* [DT] T. Dube and A. Tregub, *Excision fails for inductive-product cubical homology of closure
+* [D] T. Dube, *Excision fails for inductive-product cubical homology of closure
   spaces*.
 -/
 
@@ -91,7 +91,7 @@ theorem isRelCycleP_iff (S T : Set X) (n : ℕ) (z : Chain X (n + 1)) :
   unfold IsRelCycleP IsRelCycle
   rw [cubesInP_eq hsymm, cubesInP_eq hsymm, degInP_eq hsymm]
 
-/-- **Excision for covers by iterated interiors, for the directed interval** ([DT], Theorem 1),
+/-- **Excision for covers by iterated interiors, for the directed interval** ([D], Theorem 1),
 on a symmetric closure space. -/
 theorem plus_excision_of_iterate_int_cover {A B : Set X} {k : ℕ}
     (hcov : ∀ x, x ∈ C.int^[k] A ∨ x ∈ C.int^[k] B) (d : ℕ) (hd : d + 1 ≤ 2 * k) :

@@ -12,11 +12,11 @@ from `i` to `-i` crosses the real axis. By the degree-one criterion
 ## Main statements
 
 * `ClosureExcision.circle_interiorCover`: the cover of the circle.
-* `ClosureExcision.circle_box_excision_not_injective`: [DT], Theorem 3 (a) for the circle.
+* `ClosureExcision.circle_box_excision_not_injective`: [D], Theorem 3 (a) for the circle.
 
 ## References
 
-* [DT] T. Dube and A. Tregub, *Excision fails for inductive-product cubical homology of closure
+* [D] T. Dube, *Excision fails for inductive-product cubical homology of closure
   spaces*.
 -/
 
@@ -146,7 +146,7 @@ theorem circle_not_joined : ¬ ClosureSpace.JoinedIn (ClosureSpace.ofTop Circ) (
   · exact (hS t).2 h
   · exact (hS t).1 h
 
-/-- **Excision fails for `(I, ⊡)` on the circle** ([DT], Theorem 3 (a)), for the cover by the
+/-- **Excision fails for `(I, ⊡)` on the circle** ([D], Theorem 3 (a)), for the cover by the
 complements of `1` and `-1`: the arc from `i` through `-1` to `-i` is a relative cycle that is null
 in `(S¹, S¹ \ {-1})` but not in `(S¹ \ {1}, S¹ \ {±1})`. -/
 theorem circle_box_excision_not_injective :

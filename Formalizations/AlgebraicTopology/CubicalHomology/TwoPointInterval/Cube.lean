@@ -20,15 +20,15 @@ closure space the two conditions agree.
 ## Main statements
 
 * `ClosureSpace.isCube_iff_continuous`, `ClosureSpace.isPlusCube_iff_continuous`: the cube
-  conditions are continuity on `J₁^{⊡ n}` and on `J₊^{⊡ n}` ([DT], (2) and (3)).
+  conditions are continuity on `J₁^{⊡ n}` and on `J₊^{⊡ n}` ([D], (2) and (3)).
 * `ClosureSpace.isCube_iff_isPlusCube`: on a symmetric closure space the two conditions agree
-  ([DT], Lemma 1).
+  ([D], Lemma 1).
 
 ## References
 
 * P. Bubenik and N. Milićević, *Homotopy, homology, and persistent homology using closure
   spaces*, J. Appl. Comput. Topol. 8 (2024), 579-641.
-* [DT] T. Dube and A. Tregub, *Excision fails for inductive-product cubical homology of closure
+* [D] T. Dube, *Excision fails for inductive-product cubical homology of closure
   spaces*.
 -/
 
@@ -191,7 +191,7 @@ theorem cubeSp_Jplus : ∀ n, cubeSp Jplus n = ofRel (@upNbr n) upNbr_refl
       rw [cubeSp, cubeSp_Jplus n, Jplus, indProd_ofRel, comap_ofRel]
       exact ofRel_congr fun x y => (upNbr_succ x y).symm
 
-/-- The `(J₁, ⊡)` singular cubes are the maps satisfying `IsCube` ([DT], (2)). -/
+/-- The `(J₁, ⊡)` singular cubes are the maps satisfying `IsCube` ([D], (2)). -/
 theorem isCube_iff_continuous (C : ClosureSpace X) {n : ℕ} (σ : (Fin n → Bool) → X) :
     C.IsCube σ ↔ (cubeSp J1 n).ContinuousMap C σ := by
   rw [cubeSp_J1, continuousMap_ofRel]
@@ -202,7 +202,7 @@ theorem isCube_iff_continuous (C : ClosureSpace X) {n : ℕ} (σ : (Fin n → Bo
   · intro h x i
     exact h x _ (Or.inr ⟨i, rfl⟩)
 
-/-- The `(J₊, ⊡)` singular cubes are the maps satisfying `IsPlusCube` ([DT], (3)). -/
+/-- The `(J₊, ⊡)` singular cubes are the maps satisfying `IsPlusCube` ([D], (3)). -/
 theorem isPlusCube_iff_continuous (C : ClosureSpace X) {n : ℕ} (σ : (Fin n → Bool) → X) :
     C.IsPlusCube σ ↔ (cubeSp Jplus n).ContinuousMap C σ := by
   rw [cubeSp_Jplus, continuousMap_ofRel]

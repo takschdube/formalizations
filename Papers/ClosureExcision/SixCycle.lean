@@ -14,11 +14,11 @@ paths in `A₆ ∩ B₆` and on constant paths, and takes the value `1` on `η`.
 ## Main statements
 
 * `ClosureExcision.c6_interiorCover`: `A₆` and `B₆` form an interior cover of `C₆`.
-* `ClosureExcision.c6_box_excision_not_injective`: [DT], Theorem 3 (a) for the six-cycle.
+* `ClosureExcision.c6_box_excision_not_injective`: [D], Theorem 3 (a) for the six-cycle.
 
 ## References
 
-* [DT] T. Dube and A. Tregub, *Excision fails for inductive-product cubical homology of closure
+* [D] T. Dube, *Excision fails for inductive-product cubical homology of closure
   spaces*.
 -/
 
@@ -238,7 +238,7 @@ theorem bdPath_top_face :
     (AddSubgroup.subset_closure ⟨0, ⟨show (0 : ZMod 6) ≠ 5 by decide,
       show (0 : ZMod 6) ≠ 2 by decide⟩, rfl⟩)
 
-/-- **Excision fails for `(I, ⊡)`** ([DT], Theorem 3 (a)). The top face `η` of the sector square
+/-- **Excision fails for `(I, ⊡)`** ([D], Theorem 3 (a)). The top face `η` of the sector square
 of the hexagon loop is a relative cycle of `(B₆, A₆ ∩ B₆)` that is null in `(C₆, A₆)` but not in
 `(B₆, A₆ ∩ B₆)`. -/
 theorem c6_box_excision_not_injective :

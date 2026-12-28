@@ -12,16 +12,16 @@ by a path in `B` but by no path in `A ∩ B`.
 
 ## Main statements
 
-* `ClosureSpace.isBoxSq_sector`: the sector square of a loop is a box square ([DT], Lemma 3).
+* `ClosureSpace.isBoxSq_sector`: the sector square of a loop is a box square ([D], Lemma 3).
 * `ClosureSpace.loop_mem_null`: every loop bounds.
-* `ClosureSpace.box_H1_eq_zero`: every `1`-cycle bounds ([DT], Theorem 3 (b)).
+* `ClosureSpace.box_H1_eq_zero`: every `1`-cycle bounds ([D], Theorem 3 (b)).
 * `ClosureSpace.box_excision_not_injective_of_joined`: the excision map in degree one is not
-  injective when two points are joined in `A` and in `B` but not in `A ∩ B` ([DT],
+  injective when two points are joined in `A` and in `B` but not in `A ∩ B` ([D],
   Proposition 2).
 
 ## References
 
-* [DT] T. Dube and A. Tregub, *Excision fails for inductive-product cubical homology of closure
+* [D] T. Dube, *Excision fails for inductive-product cubical homology of closure
   spaces*.
 -/
 

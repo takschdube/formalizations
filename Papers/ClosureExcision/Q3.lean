@@ -16,12 +16,12 @@ value `6` on `z`.
 
 ## Main statements
 
-* `ClosureExcision.q3_excision_not_injective`: [DT], Theorem 2.
-* `ClosureExcision.q3_plus_excision_not_injective`: [DT], Theorem 2 for the directed interval.
+* `ClosureExcision.q3_excision_not_injective`: [D], Theorem 2.
+* `ClosureExcision.q3_plus_excision_not_injective`: [D], Theorem 2 for the directed interval.
 
 ## References
 
-* [DT] T. Dube and A. Tregub, *Excision fails for inductive-product cubical homology of closure
+* [D] T. Dube, *Excision fails for inductive-product cubical homology of closure
   spaces*.
 -/
 
@@ -285,7 +285,7 @@ theorem Φ_z3 : Φ z3 = 6 := by
   simp only [face, ι3, id]
   decide
 
-/-- **Excision fails in degree 2** ([DT], Theorem 2). For the interior cover `{A3, B3}` of `Q₃`,
+/-- **Excision fails in degree 2** ([D], Theorem 2). For the interior cover `{A3, B3}` of `Q₃`,
 the chain `z3` is a relative 2-cycle of `(B3, A3 ∩ B3)` that is null in `(Q₃, A3)` but not in
 `(B3, A3 ∩ B3)`: the excision map `H₂(B3, A3 ∩ B3) → H₂(Q₃, A3)` is not injective. -/
 theorem q3_excision_not_injective :
@@ -314,7 +314,7 @@ theorem q3_excision_not_injective :
     rw [Φ_z3] at this
     norm_num at this
 
-/-- **Excision fails in degree 2 for the directed interval** ([DT], Theorem 2). -/
+/-- **Excision fails in degree 2 for the directed interval** ([D], Theorem 2). -/
 theorem q3_plus_excision_not_injective :
     ∃ z : Chain (Fin 3 → Bool) 2, IsRelCycleP q3 B3 (A3 ∩ B3) 1 z ∧
       NullRelP q3 Set.univ A3 2 z ∧ ¬ NullRelP q3 B3 (A3 ∩ B3) 2 z := by

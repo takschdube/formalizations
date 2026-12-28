@@ -16,11 +16,11 @@ cancel, so the winding numbers of the four faces cancel. The hexagon loop has wi
 ## Main statements
 
 * `ClosureExcision.c6_prod_H1_ne_zero`: the hexagon loop is a `1`-cycle of `C₆` that does not
-  bound in `(I, ×)` ([DT], Theorem 3 (c)).
+  bound in `(I, ×)` ([D], Theorem 3 (c)).
 
 ## References
 
-* [DT] T. Dube and A. Tregub, *Excision fails for inductive-product cubical homology of closure
+* [D] T. Dube, *Excision fails for inductive-product cubical homology of closure
   spaces*.
 -/
 
@@ -364,7 +364,7 @@ theorem constIn_le_ker_pathWind : constIn (Set.univ : Set (ZMod 6)) ≤ pathWind
   show pathWind _ = 0
   rw [pathWind_single, wnum_const]
 
-/-- **`H₁` of `C₆` does not vanish in `(I, ×)`** ([DT], Theorem 3 (c)). The hexagon loop is a `1`-cycle of winding
+/-- **`H₁` of `C₆` does not vanish in `(I, ×)`** ([D], Theorem 3 (c)). The hexagon loop is a `1`-cycle of winding
 number `6`, and the winding number vanishes on boundaries of jointly continuous squares and on
 constant paths. -/
 theorem c6_prod_H1_ne_zero :

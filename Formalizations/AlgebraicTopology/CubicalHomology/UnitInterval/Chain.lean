@@ -23,11 +23,11 @@ differs from the concatenation of `α` and `β` by a null chain.
 ## Main statements
 
 * `ClosureSpace.add_rev_mem_null`, `ClosureSpace.pcat_mem_null`: reversal and concatenation up to
-  null chains ([DT], Lemma 4).
+  null chains ([D], Lemma 4).
 
 ## References
 
-* [DT] T. Dube and A. Tregub, *Excision fails for inductive-product cubical homology of closure
+* [D] T. Dube, *Excision fails for inductive-product cubical homology of closure
   spaces*.
 -/
 

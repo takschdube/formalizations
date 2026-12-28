@@ -1,6 +1,6 @@
 # Excision fails for inductive-product cubical homology of closure spaces
 
-Taksch Dube and Alexander Tregub. MSC 2020: 55N35 (primary); 54A05, 05C10, 68V20.
+Taksch Dube. MSC 2020: 55N35 (primary); 54A05, 05C10, 68V20.
 
 Release `closure-space-excision-v1`. The general results of the paper are in the cubical homology area of the library, and this folder holds its three examples: the 3-cube graph, the six-cycle and the circle. Statement numbers are the paper's; each kind of statement is numbered separately. The Lean name of each statement is in Table 2 of the paper and in [`check_axioms.lean`](../../scripts/closure-space-excision/check_axioms.lean).
 

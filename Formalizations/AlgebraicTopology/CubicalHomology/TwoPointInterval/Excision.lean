@@ -12,16 +12,16 @@ step of closure along each edge.
 ## Main statements
 
 * `ClosureSpace.mem_of_iterate_int`: walking along a cube from the `m`-fold interior of `S` for at
-  most `m` edges stays in `S` ([DT], Lemma 2).
-* `ClosureSpace.cube_small`: small cubes ([DT], Proposition 1).
+  most `m` edges stays in `S` ([D], Lemma 2).
+* `ClosureSpace.cube_small`: small cubes ([D], Proposition 1).
 * `ClosureSpace.excision_injective`, `ClosureSpace.excision_surjective`,
-  `ClosureSpace.excision_surjective_zero`: excision for small cubes ([DT], Theorem 4).
+  `ClosureSpace.excision_surjective_zero`: excision for small cubes ([D], Theorem 4).
 * `ClosureSpace.excision_of_iterate_int_cover`: excision in degrees below `2k` for covers by
-  `k`-fold interiors ([DT], Theorem 1).
+  `k`-fold interiors ([D], Theorem 1).
 
 ## References
 
-* [DT] T. Dube and A. Tregub, *Excision fails for inductive-product cubical homology of closure
+* [D] T. Dube, *Excision fails for inductive-product cubical homology of closure
   spaces*.
 -/
 
@@ -217,7 +217,7 @@ theorem excision_surjective_zero {C : ClosureSpace X} {A B : Set X}
   rw [this]
   exact AddSubgroup.mem_sup_left (AddSubgroup.mem_sup_right (proj_mem_cubesIn hz))
 
-/-- **Excision for covers by iterated interiors** ([DT], Theorem 1). If the `k`-fold interiors of
+/-- **Excision for covers by iterated interiors** ([D], Theorem 1). If the `k`-fold interiors of
 `A` and `B` cover `X`, then every cube of dimension at most `2k` lies in `A` or in `B`, and for
 every `d ≤ 2k - 1` the excision map `H_d(B, A ∩ B) → H_d(X, A)` is injective and surjective. -/
 theorem excision_of_iterate_int_cover {C : ClosureSpace X} {A B : Set X} {k : ℕ}
